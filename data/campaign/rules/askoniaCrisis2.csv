@@ -3834,13 +3834,13 @@ FireAll SD7ScaTalkOpts",,,
 SD7ScaTalkAskLeo,DialogOptionSelected,$option == sd7s_caTalkAskLeo,"AddTextSmall ""Leonidas đang ở trong thể tích có thể sinh sống này."" $sd7s_aureolinColor
 AddText ""    Rất tiếc phải báo tin, thuyền trưởng, nhưng anh ta đi rồi."" $sd7s_crasisColor
 AddTextSmall ""Crasis đang nói quá lên. Leonidas đang nằm trong nôi duy trì sự sống của anh ta."" $sd7s_aureolinColor
-AddText""    (Allow me to correct myself; 'hate' is a broad descriptor, but I anticipate a certain amount of disappointment will be aroused by our young dictator-to-be.) Though as my dear partner demonstrates, it really depends on your outlook on the situation."" $sd7s_crasisColor
+AddText""    (Cho tôi đính chính lại một chút; 'ghét' thì hơi rộng, nhưng tôi đoán vị độc tài tương lai trẻ tuổi của chúng ta sẽ gây ra không ít thất vọng đâu.) Dù vậy, như cộng sự thân mến của tôi vừa chứng minh, còn tùy cách nhìn nhận tình hình của bạn nữa."" $sd7s_crasisColor
 $askedLeo = true 0
 FireAll SD7ScaTalkOpts","Một khoảng lặng, rất ngắn.",,
 SD7ScaTalkAskLeo2,DialogOptionSelected,$option == sd7s_caTalkAskLeo2,"AddTextSmall ""Phủ định. Leonidas có hoạt động não."" $sd7s_aureolinColor
 AddText ""    - Nhưng với mục đích của bạn thì chẳng khác gì đã chết. Hay với mục đích của cấp trên bạn? Về bên đó tôi đã phải suy đoán cho đến giờ, nên có lẽ bạn sẽ làm rõ một hai điều cho chúng tôi - tin tôi đi, điều đó sẽ làm dịu (hoặc củng cố) sự lo âu của Aureolin nhiều đấy."" $sd7s_crasisColor
 AddTextSmall ""Mô phỏng các kịch bản kết cục tiêu cực của tôi được thúc đẩy bởi mong muốn hợp lý là tự bảo tồn. Không phải lo âu."" $sd7s_aureolinColor
-AddText""    What Aureolin (so defensive!) means is they'd appreciate knowing who you work for. What is your intention here, captain?"" $sd7s_crasisColor
+AddText""    Ý của Aureolin (phản ứng mạnh thế!) là họ muốn biết bạn đang làm việc cho ai. Mục đích của bạn ở đây là gì, thuyền trưởng?"" $sd7s_crasisColor
 AddTextSmall ""Tôi không chống chế. Tôi nói đúng."" $sd7s_aureolinColor
 $askedLeo2 = true 0
 #$fromLeonidasBreakA = true 0",,"sd7s_caTalkAskLeo3:Tiếp tục","# cut the SDSE interrupt, will do that at the end -dgb"
@@ -25252,7 +25252,7 @@ SDRHectorTOffPatrolOpenComm,OpenCommLink,"$global.askoniaStandoff
 $entity.transponderOffConv score:100
 $faction.id == sindrian_diktat
 $player.sdr_pledgedSupportHector
-$player.fcm_faction == sindrian_diktat","AddText ""\""Running with the transponder off in $faction space is against the law. You're hereby ordered to turn your transponder on, identify yourself immediately, and submit to a cargo scan for contraband.\""""
+$player.fcm_faction == sindrian_diktat","AddText ""\""Vận hành tàu mà tắt bộ phát đáp trong không phận $faction là vi phạm pháp luật. Bạn được lệnh lập tức bật bộ phát đáp, khai báo danh tính và chấp hành việc quét khoang hàng tìm hàng lậu.\""""
 AdjustRep $faction.id TRANSPONDER_OFF
 AdjustRepActivePerson TRANSPONDER_OFF
 SetTooltip sdrHector_transponderReply ""Ân huệ của Hector hẳn phải đáng giá điều gì đó.""",,"0:sdrHector_transponderReply:""Ngài có biết tôi là ai không?"" (gửi mã liên lạc)
@@ -25285,7 +25285,7 @@ $faction.id == hegemony
 $global.sdse_agreedToHelpRao
 $player.fcm_faction == hegemony
 $global.sd7s_missionCompleted
-!$global.askoniaStandoffDone","AddText ""\""Running with the transponder off in $faction space is against the law. You're hereby ordered to turn your transponder on, identify yourself immediately, and submit to a cargo scan for contraband.\""""
+!$global.askoniaStandoffDone","AddText ""\""Vận hành tàu mà tắt bộ phát đáp trong không phận $faction là vi phạm pháp luật. Bạn được lệnh lập tức bật bộ phát đáp, khai báo danh tính và chấp hành việc quét khoang hàng tìm hàng lậu.\""""
 AdjustRep $faction.id TRANSPONDER_OFF
 AdjustRepActivePerson TRANSPONDER_OFF
 SetTooltip sdrRao_transponderReply ""Orcus Rao hẳn phải cho đủ loại hoạt động đáng ngờ chạy qua Ragnar Complex. Chắc chắn ông ta đã đánh dấu bạn là một trường hợp ngoại lệ nào đó...""",,"0:sdrRao_transponderReply:""Tôi làm việc cho Đô đốc Rao, $rank.""

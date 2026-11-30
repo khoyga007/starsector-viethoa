@@ -3751,7 +3751,7 @@ SetStoryOption avoid_scan 1 avoidCargoScan ui_char_spent_story_point ""Thuyết 
 tOffPatrolOpenCommNotFirstTime,OpenCommLink,"!$entity.patrolAllowTOff
 $entity.transponderOffConv score:100
 $entity.sawPlayerWithTOffCount == 2.0 score:10
-$entity.relativeStrength >= 0","AddText""\""I told you last time to keep your transponder on.\""""
+$entity.relativeStrength >= 0","AddText""\""Lần trước tôi đã bảo bạn phải bật bộ phát đáp rồi.\""""
 AdjustRep $faction.id TRANSPONDER_OFF
 AdjustRepActivePerson TRANSPONDER_OFF
 AddText ""Đường liên lạc bị ngắt trước khi bạn kịp phản hồi.""

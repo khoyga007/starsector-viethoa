@@ -39,5 +39,8 @@
 		"mercPatrol": "Hạm đội tấn công",
 		"mercArmada": "Hạm đội lớn",
 		"taskForce": "Hạm đội báo thù"
-	}
+	},
+	"displayNameWithArticle": "pirates",
+	"displayNameIsOrAre": "",
+	"personNamePrefixAOrAn": "một"
 }

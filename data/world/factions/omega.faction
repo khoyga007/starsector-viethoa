@@ -4,5 +4,9 @@
 		"patrolMedium": "Hiện thân",
 		"patrolLarge": "Xâm nhập lớn",
 		"battlestation": "Xâm nhập ổn định"
-	}
+	},
+	"displayNameWithArticle": "Omega",
+	"displayNameLongWithArticle": "Omega",
+	"displayNameIsOrAre": "",
+	"personNamePrefixAOrAn": "một"
 }

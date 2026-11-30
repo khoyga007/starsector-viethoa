@@ -3,5 +3,9 @@
 		"patrolSmall": "Đợt công kích thứ nhất",
 		"patrolMedium": "Đợt công kích thứ hai",
 		"patrolLarge": "Đợt công kích thứ ba"
-	}
+	},
+	"displayNameWithArticle": "Threat",
+	"displayNameLongWithArticle": "Threat",
+	"displayNameIsOrAre": "",
+	"personNamePrefixAOrAn": "một"
 }

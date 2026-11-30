@@ -3,5 +3,9 @@
 		"patrolSmall": "Hiện thân yếu",
 		"patrolMedium": "Hiện thân mạnh",
 		"patrolLarge": "Hiện thân siêu việt"
-	}
+	},
+	"displayNameWithArticle": "Shrouded Dweller",
+	"displayNameLongWithArticle": "Shrouded Dweller",
+	"displayNameIsOrAre": "",
+	"personNamePrefixAOrAn": "một"
 }

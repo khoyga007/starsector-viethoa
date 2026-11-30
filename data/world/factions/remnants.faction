@@ -1,5 +1,9 @@
 {
 	"fleetTypeNames": {
 		"patrolSmall": "Mảnh vỡ"
-	}
+	},
+	"displayNameWithArticle": "remnant",
+	"displayNameLongWithArticle": "AI Remnants",
+	"displayNameIsOrAre": "",
+	"personNamePrefixAOrAn": "một"
 }

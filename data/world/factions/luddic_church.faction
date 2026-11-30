@@ -35,5 +35,9 @@
 		"patrolLarge": "Hạm đội Thánh",
 		"inspectionFleet": "Thẩm phán thiêng liêng",
 		"taskForce": "Sứ mệnh được phước"
-	}
+	},
+	"displayNameWithArticle": "Luddic Church",
+	"displayNameLongWithArticle": "Church of Galactic Redemption",
+	"displayNameIsOrAre": "",
+	"personNamePrefixAOrAn": "một"
 }

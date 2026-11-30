@@ -10,5 +10,9 @@
 		"inspectionFleet": "Hạm đội thanh tra",
 		"taskForce": "Đội đặc nhiệm",
 		"foodReliefFleet": "Đoàn cứu trợ"
-	}
+	},
+	"displayNameWithArticle": "Persean League",
+	"displayNameLongWithArticle": "Persean League",
+	"displayNameIsOrAre": "",
+	"personNamePrefixAOrAn": "một"
 }

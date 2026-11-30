@@ -19,5 +19,8 @@
 		"inspectionFleet": "Hạm đội an ninh nội bộ",
 		"taskForce": "Đội đặc nhiệm",
 		"foodReliefFleet": "Đoàn cứu trợ"
-	}
+	},
+	"displayNameWithArticle": "Sindrian Diktat",
+	"displayNameIsOrAre": "",
+	"personNamePrefixAOrAn": "một"
 }

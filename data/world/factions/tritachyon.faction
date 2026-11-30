@@ -42,5 +42,8 @@
 		"foodReliefFleet": "Đoàn cứu trợ",
 		"mercBountyHunter": "Nhà thầu thu hồi",
 		"mercPrivateer": "Nhà thầu an ninh"
-	}
+	},
+	"displayNameLongWithArticle": "Tri-Tachyon Corporation",
+	"displayNameIsOrAre": "",
+	"personNamePrefixAOrAn": "một"
 }

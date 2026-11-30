@@ -5,5 +5,9 @@
 		"mercPrivateer": "Tư nhân vũ trang",
 		"mercPatrol": "Tuần tra lính đánh thuê",
 		"mercArmada": "Công ty lính đánh thuê"
-	}
+	},
+	"displayNameWithArticle": "independent",
+	"displayNameLongWithArticle": "independents",
+	"displayNameIsOrAre": "",
+	"personNamePrefixAOrAn": "một"
 }

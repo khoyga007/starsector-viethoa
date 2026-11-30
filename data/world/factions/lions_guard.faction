@@ -3,5 +3,8 @@
 		"patrolSmall": "Trinh sát Lion's Guard",
 		"patrolMedium": "Tuần tra Lion's Guard",
 		"patrolLarge": "Biệt đội Lion's Guard"
-	}
+	},
+	"displayNameWithArticle": "Lion's Guard",
+	"displayNameIsOrAre": "",
+	"personNamePrefixAOrAn": "một"
 }

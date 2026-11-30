@@ -39,5 +39,8 @@
 		"patrolLarge": "Hạm đội Thánh",
 		"inspectionFleet": "Thẩm phán được phước",
 		"taskForce": "Cuộc thập tự chinh"
-	}
+	},
+	"displayNameWithArticle": "Luddic Path",
+	"displayNameIsOrAre": "",
+	"personNamePrefixAOrAn": "một"
 }
